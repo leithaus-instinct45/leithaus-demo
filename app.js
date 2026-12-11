@@ -167,7 +167,7 @@
         watchdog = null;
         return;
       }
-      if (Date.now() - t0 < 1400) return;
+      if (Date.now() - t0 < 2500) return;
       if (!synth.speaking && !synth.pending) {
         stopEverything();
         if (!speechStarted) toast('الجهاز مش لاقي صوت عربي متاح. جرّب «صوت مسجّل».');
