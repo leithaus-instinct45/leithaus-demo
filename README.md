@@ -12,7 +12,7 @@ The three stories on the page are placeholders for the demo, not real reporting.
 - `index.html` — page
 - `styles.css` — Leithaus identity: night base, sunrise accent, grain
 - `app.js` — player logic (speech + audio, one at a time, stop control)
-- `assets/logo.svg` — Leithaus logo (used as-is)
-- `assets/story-1..3.wav` — the recorded versions
+- `logo.svg` — Leithaus logo (used as-is)
+- `story-1..3.wav` — the recorded versions
 
 Static site, no build step. Hosted with GitHub Pages.
